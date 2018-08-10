@@ -11,4 +11,4 @@ Let _Prob_ be the acceptance probability used in simulated annealing. _Prob_ tak
 1. For each time step k = 1, 2, ..., T repeat the following, where A<sub>k</sub> is the set of alive variable (i.e. |x<sub>k</sub>(i)| &le; 1-1/n for i &#8946; A<sub>k</sub>) and _Temp_<sub>k</sub> is the current temperature:
     1. Solve SDP in _An Algorithm for Komlos Conjecture Matching Banaszczyk's Bound_ (2016, Bansal et al.) and get an updating vector u.
     1. Let r<sub>k</sub> be a random &#8723;1 vector. For each alive variable i &#8946; A<sub>k</sub>, update x<sub>k</sub>(i) = x<sub>k-1</sub>(i)+γ&lt;r<sub>k</sub>, u<sub>i</sub>&gt; with probability _Prob_(_disc_(_round_(x<sub>k</sub>)), _disc_(_round_(x<sub>k-1</sub>)), _Temp_<sub>k</sub>).
-1. Generate the final coloring by rounding the _best_ relaxed coloring.
+1. Generate the final coloring by rounding the _best_ relaxed coloring x<sub>k</sub>.
