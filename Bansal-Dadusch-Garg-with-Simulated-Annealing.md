@@ -6,7 +6,6 @@
 1. Generate the final coloring by rounding.
 
 ## Combined with simulated annealing
-Let _round_ be the vector-rounding function: _round_(x)(i) = 1 if x(i) &ge; 0 and 0 else.
 Let _Prob_ be the acceptance probability used in simulated annealing. _Prob_ takes here two discrepancies and current temperature.
 1. Initialize x<sub>0</sub>(i) = 0 for all i &#8946; [n].
 1. For each time step k = 1, 2, ..., T repeat the following, where A<sub>k</sub> is the set of alive variable (i.e. |x<sub>k</sub>(i)| &le; 1-1/n for i &#8946; A<sub>k</sub>) and _Temp_<sub>k</sub> is the current temperature:
