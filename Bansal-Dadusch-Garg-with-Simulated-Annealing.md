@@ -5,7 +5,7 @@
     1. Let r<sub>k</sub> be a random &#8723;1 vector. For each alive variable i &#8946; A<sub>k</sub>, update x<sub>k</sub>(i) = x<sub>k-1</sub>(i)+γ&lt;r<sub>k</sub>, u<sub>i</sub>&gt;.
 1. Generate the final coloring by rounding.
 
-## with simulated annealing
+## Combined with simulated annealing
 Let _round_ be the vector-rounding function: _round_(x)(i) = 1 if x(i) &ge; 0 and 0 else.
 Let _Prob_ be the probability function used in simulated annealing. _Prob_ takes two discrepancies and current temperature.
 1. Initialize x<sub>0</sub>(i) = 0 for all i &#8946; [n].
